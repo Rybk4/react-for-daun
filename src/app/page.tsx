@@ -37,29 +37,8 @@ export default function Home() {
     }, [count]);
 
     return (
-        <div>
-            <ul>
-                {ids ? (
-                    ids.map((user) => {
-                        return (
-                            <div key={user.name}>
-                                <h2>{user.name}</h2>
-                                <p>{user.age}</p>
-                                <p>{user.city}</p>
-                            </div>
-                        );
-                    })
-                ) : (
-                    <p>asd</p>
-                )}
-            </ul>
-
-            <h1>Счет {count}</h1>
-            <h2>Count1 {count1}</h2>
-            <button onClick={() => setCount((prev) => prev + 1)}>click</button>
-            <span className="hidden text-4xl" ref={zalupa}>
-                ZOV
-            </span>
+        <div className="flex justify-center items-center h-screen w-full">
+            <h1 className="text-4xl italic">dashboard</h1>
         </div>
     );
 }
